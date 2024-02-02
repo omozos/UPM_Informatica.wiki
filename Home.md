@@ -1,5 +1,6 @@
 
-https://chat.whatsapp.com/Ed5CgTrr8wx3cxLsfzd5Td
+Chat:
+https://meet.google.com/sqt-wagq-kro
 
 
 
